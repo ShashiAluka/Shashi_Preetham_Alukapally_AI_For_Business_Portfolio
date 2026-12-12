@@ -26,9 +26,9 @@ I used Generative AI, specifically Claude (an AI assistant by Anthropic), as a l
 <br>
 
 ## Link to the Project Notebooks:<br>
-- Project 2:https://colab.research.google.com/drive/1zDsHeIVG4qaFZhQP-ZJShRQRtEptplq7?usp=sharing
-- Project 3:https://colab.research.google.com/drive/1DaezCKnasmwrHng_WS8UzVgxWUTOYzsM?usp=sharing
-- Project 4:https://colab.research.google.com/drive/1NXz9FC9xtlR_a-T0422T5ZSOjSa11ah7?usp=sharing
-- Project 5:https://colab.research.google.com/drive/1yh6gPlV4CISB2lzE-Tn3D7nwQZUuaGAk?usp=sharing
-- Project 6:https://colab.research.google.com/drive/12lfq82zvCgObdHcFfR5mOaPo_pQUD0mK?usp=sharing
-- Project 7:https://colab.research.google.com/drive/1OZpAklVXUqKoihktwOuBG7KLsP5TX4sq?usp=sharing
+- Project 2:https://colab.research.google.com/drive/1zDsHeIVG4qaFZhQP-ZJShRQRtEptplq7?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
+- Project 3:https://colab.research.google.com/drive/1DaezCKnasmwrHng_WS8UzVgxWUTOYzsM?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
+- Project 4:https://colab.research.google.com/drive/1NXz9FC9xtlR_a-T0422T5ZSOjSa11ah7?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
+- Project 5:https://colab.research.google.com/drive/1yh6gPlV4CISB2lzE-Tn3D7nwQZUuaGAk?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
+- Project 6:https://colab.research.google.com/drive/12lfq82zvCgObdHcFfR5mOaPo_pQUD0mK?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
+- Project 7:https://colab.research.google.com/drive/1OZpAklVXUqKoihktwOuBG7KLsP5TX4sq?usp=sharing (https://drive.google.com/drive/folders/1s5shMD4oI4c3AVTUIqFvVAeKtmGL_jes?usp=drive_link)
